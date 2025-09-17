@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pokesaur — Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="menu.css" />
+</head>
+<body>
+
+  <!-- Fixed blue nav (same look as home) -->
+  <header class="nav">
+        <div class="nav-inner">
+        <a class="nav-left" href="menu.html">Menu</a>
+        <a class="brand" href="index.html">POKESAUR</a>
+        <a class="btn small" href="https://order.example.com" target="_blank" rel="noopener">Order Now</a>
+        </div>
+  </header>
+
+  <main class="menu-page">
+        <div class="container layout">
+        <!-- Sidebar -->
+        <aside class="sidebar" role="tablist" aria-label="Menu categories">
+            <button class="side-link active" role="tab" aria-selected="true" data-target="full">Full Menu</button>
+            <button class="side-link" role="tab" aria-selected="false" data-target="bowls">Bowls</button>
+            <button class="side-link" role="tab" aria-selected="false" data-target="onigiri">Onigiri</button>
+            <button class="side-link" role="tab" aria-selected="false" data-target="drinks">Drinks</button>
+        </aside>
+
+      <!-- Content -->
+      <section class="content">
+            <h1 id="panel-title">Full Menu</h1>
+
+            <!-- FULL MENU (default) -->
+            <div class="cards show" id="panel-full" role="tabpanel" aria-labelledby="Full Menu">
+            <a class="card big" href="#" aria-label="Go to Bowls">
+                <img src="assets/pokebowl.png" alt="" />
+                <h3>Bowls</h3>
+            </a>
+            <a class="card big" href="#" aria-label="Go to Onigiri">
+                <img src="assets/onigiri.png" alt="" />
+                <h3>Onigiri</h3>
+            </a>
+            <a class="card big" href="#" aria-label="Go to Drinks">
+                <img src="assets/drinks.webp" alt="" />
+                <h3>Drinks</h3>
+            </a>
+            </div>
+
+        <!-- BOWLS -->
+        <div class="cards" id="panel-bowls" role="tabpanel" aria-labelledby="Bowls">
+            <a class="card" href="https://order.example.com/pokebowl" target="_blank" rel="noopener">
+                <img src="assets/pokebowl.png" alt="" />
+                <h3>PokeSaur Bowl</h3>
+                <p>Salmon, mango, cucumber, rice</p>
+            </a>
+            <a class="card" href="#" >
+                <img src="assets/pokebowl.png" alt="" />
+                <h3>SpicyBowl</h3>
+                <p>Tuna, chili aioli, edamame</p>
+            </a>
+            <a class="card" href="#" >
+                <img src="assets/pokebowl.png" alt="" />
+                <h3>OceanBowl</h3>
+                <p>Tuna, chili aioli, edamame</p>
+            </a>
+            <a class="card" href="#" >
+                <img src="assets/pokebowl.png" alt="" />
+                <h3>PokeNachos</h3>
+                <p>Tuna, chili aioli, edamame</p>
+            </a>
+            <a class="card" href="#">
+                <img src="assets/pokebowl.png" alt="" />
+                <h3>CustomBowl</h3>
+                <p>Tofu, avocado, seasonal greens</p>
+          </a>
+        </div>
+
+        <!-- ONIGIRI -->
+        <div class="cards" id="panel-onigiri" role="tabpanel" aria-labelledby="Onigiri">
+            <a class="card" href="#">
+                <img src="assets/onigiri.png" alt="" />
+                <h3>Salmon Mayo</h3>
+                <p>Cooked Salmon + Mayo</p>
+            </a>
+            <a class="card" href="#">
+                <img src="assets/onigiri.png" alt="" />
+                <h3>Tuna Mayo</h3>
+                <p>Cooked Tuna + Mayo</p>
+            </a>
+            <a class="card" href="#">
+                <img src="assets/onigiri.png" alt="" />
+                <h3>Spicy Salmon</h3>
+                <p>Raw Salmon + Spicy Mayo, Siracha, Eel Sauce</p>
+            </a>
+            <a class="card" href="#">
+                <img src="assets/onigiri.png" alt="" />
+                <h3>Spicy Tuna</h3>
+                <p>Raw Tuna + Spicy Mayo, Siracha, Eel Sauce</p>
+            </a>
+            <a class="card" href="#">
+                <img src="assets/onigiri.png" alt="" />
+                <h3>Chicken Karage</h3>
+                <p>Fried Japanese Chicken + Spicy Mayo</p>
+            </a>
+            <a class="card" href="#">
+                <img src="assets/onigiri.png" alt="" />
+                <h3>California</h3>
+                <p>Imitation Crab + Avacado</p>
+            </a>
+            <a class="card" href="#">
+                <img src="assets/onigiri.png" alt="" />
+                <h3>Avacado</h3>
+                <p>Avacado + Eel Sauce</p>
+            </a>
+            <a class="card" href="#">
+                <img src="assets/onigiri.png" alt="" />
+                <h3>Tofu</h3>
+                <p>Tofu + Eel Sauce</p>
+            </a>
+            <a class="card" href="#">
+                <img src="assets/onigiri.png" alt="" />
+                <h3>Jalepeno</h3>
+                <p>Jalapeno + Spicy Mayo</p>
+            </a>
+            <a class="card" href="#">
+                <img src="assets/onigiri.png" alt="" />
+                <h3>Seaweed Salad</h3>
+                <p>Seaweed Salad</p>
+            </a>
+            <a class="card" href="#">
+                <img src="assets/onigiri.png" alt="" />
+                <h3>Soft Shell</h3>
+                <p>Fried Soft Shell + Eel Sauce</p>
+            </a>
+            <a class="card" href="#">
+                <img src="assets/onigiri.png" alt="" />
+                <h3>Crispy Shrimp</h3>
+                <p>Crispy Shrimp + Eel Sauce</p>
+            </a>
+            <a class="card" href="#">
+                <img src="assets/onigiri.png" alt="" />
+                <h3>Fried Oyster</h3>
+                <p>Fried Oyster + Eel Sauce</p>
+            </a>
+        </div>
+
+        <!-- DRINKS -->
+        <div class="cards" id="panel-drinks" role="tabpanel" aria-labelledby="Drinks">
+            <a class="card" href="#">
+                <img src="assets/drink.jpg" alt="" />
+                <h3>House Lemonade</h3>
+                <p>Fresh-squeezed</p>
+            </a>
+            <a class="card" href="#">
+                <img src="assets/drink.jpg" alt="" />
+                <h3>Thai Iced Tea</h3>
+                <p>Classic & creamy</p>
+            </a>
+            <a class="card" href="#">
+                <img src="assets/drink.jpg" alt="" />
+                <h3>Matcha Latte</h3>
+                <p>Stone-ground matcha</p>
+            </a>
+            </div>
+        </section>
+        </div>
+  </main>
+
+  <script>
+    // Sidebar tab behavior
+    const links = document.querySelectorAll('.side-link');
+    const panels = {
+        full: document.getElementById('panel-full'),
+        bowls: document.getElementById('panel-bowls'),
+        onigiri: document.getElementById('panel-onigiri'),
+        drinks: document.getElementById('panel-drinks'),
+    };
+    const title = document.getElementById('panel-title');
+
+    links.forEach(btn => {
+        btn.addEventListener('click', () => {
+            // active state
+            links.forEach(b => { b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
+            btn.classList.add('active');
+            btn.setAttribute('aria-selected','true');
+
+            // swap panel
+            Object.values(panels).forEach(p => p.classList.remove('show'));
+            const key = btn.dataset.target;
+            panels[key].classList.add('show');
+
+            // title
+            title.textContent = btn.textContent;
+        });
+    });
+
+    // Make the three big cards in Full Menu jump to their category
+    document.querySelectorAll('#panel-full .card').forEach((card, i) => {
+        const map = ['bowls','onigiri','drinks'];
+        card.addEventListener('click', (e) => {
+            e.preventDefault();
+            document.querySelector(`.side-link[data-target="${map[i]}"]`).click();
+        });
+        });
+    </script>
+</body>
+</html>
